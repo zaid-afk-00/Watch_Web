@@ -8,7 +8,7 @@ This first version is the homepage. It runs entirely in the browser, with no bac
 
 ## What's on the homepage
 
-- **Hero:** full-height video of a watch movement
+- **Hero:** full-height video of a watch movement with title and a button that will leaad to the wishlist
 - **Explore My Archive:** entry points to Collections, Wishlist and Sold
 - **Featured Watches:** recent addition, most worn, special and digital picks
 - **My Watch Journey:** a timeline from my first school watch in 2016 to today
